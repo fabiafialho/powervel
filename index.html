@@ -289,12 +289,15 @@ max-width:500px;line-height:1.5;
 /* Ajustes visuais HR - sem alterar o formulario ou sua logica */
 :root{--yellow:#f7931e;--navy:#0b1f47;--navy2:#13356f;--green:#7ab337;}
 body{background:#fff;}
-.hr-header{background:#fff;border-bottom:1px solid #e9edf4;padding:7px 22px;}
-.hr-header-inner{max-width:1150px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;}
-.hr-logo{display:block;width:170px;max-width:45vw;height:auto;max-height:62px;object-fit:contain;}
+.hr-header{background:#fff;border-bottom:1px solid #e9edf4;padding:6px 14px;}
+.hr-header-inner{max-width:1150px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;}
+.hr-brand{display:flex;align-items:center;gap:12px;min-width:0;flex:1;justify-content:flex-start;}
+.hr-logo{display:block;width:82px;max-width:28vw;height:auto;max-height:74px;object-fit:contain;border-radius:18px;}
+.hr-brand-copy{font-size:13px;font-weight:800;color:#10285b;line-height:1.2;white-space:normal;max-width:180px;}
+.hr-brand-copy small{display:block;font-size:11px;font-weight:600;color:#667085;margin-top:2px;}
 .hr-header a,.hr-footer a{color:#10285b;text-decoration:none;font-size:13px;font-weight:600;}
 .hr-header a:hover,.hr-footer a:hover{text-decoration:underline;}
-.hr-nav{display:flex;gap:16px;flex-wrap:wrap;justify-content:flex-end;}
+.hr-nav{display:flex;gap:16px;flex-wrap:wrap;justify-content:flex-end;align-items:center;}
 .hero{background:linear-gradient(125deg,#f7f9fd 0%,#fff 75%);min-height:auto;}
 .hero:after{background:rgba(245,130,32,.07);}
 .hero h1{color:#071c50;}
@@ -308,14 +311,17 @@ body{background:#fff;}
 .dropdown-opts .opt.sel{background:#fff1e5;color:#8d430a;}
 .hr-footer{padding:22px 18px;background:#f7f9fc;border-top:1px solid #e5eaf1;text-align:center;color:#56647b;font-size:12px;line-height:1.7;}
 .hr-footer-links{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:7px;}
-@media(max-width:600px){.hr-header{padding:5px 12px}.hr-header-inner{min-height:44px}.hr-logo{width:132px;max-height:48px}.hr-nav{gap:9px}.hr-header a{font-size:11px}.container{padding-top:25px;padding-bottom:30px}}
+@media(max-width:600px){.hr-header{padding:6px 10px}.hr-header-inner{min-height:46px;gap:10px}.hr-brand{gap:8px}.hr-logo{width:68px;max-height:56px}.hr-brand-copy{font-size:11px;max-width:120px}.hr-brand-copy small{font-size:10px}.hr-nav{gap:10px}.hr-header a{font-size:11px}.container{padding-top:25px;padding-bottom:30px}}
 
 /* Cores da PowerVel — preservando o layout original */
 :root{--yellow:#f7931e;--navy:#0b1f47;--navy2:#13356f;--green:#7ab337;}
 .hero{background:linear-gradient(125deg,#fff7ef 0%,#ffffff 74%);min-height:auto;}
 .hero:after{background:rgba(247,147,30,.08);}
 .hero h1{color:#0b1f47;}.hero h1 span{color:#f7931e;}
-.hero-sub{color:#4e5765;}
+.hero-sub{color:#4e5765;margin-top:0;}
+.hero-highlight{display:inline-block;background:#fff2e2;border:1px solid #ffd1a1;color:#8a4505;padding:14px 16px;border-radius:14px;font-size:16px;font-weight:700;line-height:1.45;margin-top:18px;box-shadow:0 8px 20px rgba(247,147,30,.10);}
+.below-form-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+.below-form-badges .badge{background:#fff;color:#252d37;border:1px solid #dfe5ee;}
 .location{background:#fff2e2;color:#b45d00;border-color:#ffd1a1;}
 .badge{background:#fff;color:#252d37;border-color:#dfe5ee;}
 .submit-btn{background:#f7931e;color:#fff;box-shadow:0 8px 20px rgba(247,147,30,.22);}
@@ -327,11 +333,36 @@ body{background:#fff;}
 .progress-bar{background:#f7931e;}
 .page2-icon{background:#f7931e;color:#fff;}
 .q-next{background:#0b1f47;color:#fff;}
-.hr-logo{width:180px;max-height:72px;border-radius:18px;}
+
+
+.hr-header{padding:6px 12px}.hr-header-inner{justify-content:flex-start;gap:14px}.hr-header-inner>a{flex:none}.hr-logo{width:76px;height:76px;max-height:none;object-fit:contain}.hr-brand-copy{font-size:16px;max-width:none;line-height:1.25;font-weight:700}@media(max-width:600px){.hr-logo{width:65px;height:65px;max-height:none}.hr-brand-copy{font-size:15px;max-width:none}}
+
+/* Tipografia e alinhamento inspirados na Reduzza */
+body{font-family:system-ui,Arial,sans-serif;font-size:18px;line-height:1.55}
+button,input,textarea,select{font-family:inherit}
+.hr-header-inner{justify-content:center;gap:12px}
+.hr-brand-copy{text-align:center;font-size:16px;line-height:1.3}
+.hero-grid>div:first-child{text-align:center}
+.hero h1{font-size:clamp(32px,4.4vw,55px);line-height:1.12;letter-spacing:-1px;font-weight:800}
+.hero-highlight{display:block;background:#c75b08;color:#fff;border:0;font-size:18px;line-height:1.4;font-weight:700;text-align:center;padding:14px 16px;margin:16px auto 0;border-radius:12px}
+.form-card-title{text-align:center;font-size:25px;line-height:1.2;margin-bottom:18px;font-weight:750}
+.field label{font-size:16px;font-weight:650}
+.input,.dropdown-trigger{font-size:16px}
+.badges,.below-form-badges{justify-content:center;text-align:center}
+.badge{font-size:14px}
+@media(max-width:800px){.container{padding:18px 14px 26px}.hero-grid{gap:14px}.hero h1{font-size:clamp(26px,7.4vw,37px);letter-spacing:-.8px}.location{margin-bottom:12px;font-size:12px}.hero-highlight{font-size:17px;margin-top:12px;padding:12px}.form-card{padding:20px 16px}.hr-header-inner{justify-content:center}.hr-logo{width:65px;height:65px}.hr-brand-copy{font-size:15px}.form-card-title{font-size:23px}}
+
+/* Cabeçalho: destaque da região */
+.hr-header-inner{justify-content:center;gap:16px}
+.hr-brand-copy{text-align:center;max-width:none;line-height:1.2;padding-left:16px;border-left:2px solid #f7931e}
+.region-intro{display:block;font-size:13px;font-weight:500;color:#667085;margin-bottom:3px}
+.region-name{display:block;font-size:20px;font-weight:800;color:#0b1f47;letter-spacing:-.4px}
+@media(max-width:600px){.hr-header-inner{justify-content:center;gap:12px}.hr-brand-copy{padding-left:12px}.region-intro{font-size:12px}.region-name{font-size:18px}}
+.hr-header .hr-header-inner{justify-content:center;align-items:center}.hr-header .hr-brand-copy{text-align:center}
 </style>
 </head>
 <body>
-<header class="hr-header"><div class="hr-header-inner"><a href="index.html" aria-label="PowerVel Energia Solar - início"><img class="hr-logo" src="logo-powervel.png" alt="PowerVel Energia Solar"></a><nav class="hr-nav"><a href="#page1">Orçamento</a><a href="privacidade.html">Privacidade</a></nav></div></header>
+<header class="hr-header"><div class="hr-header-inner"><a href="index.html" aria-label="PowerVel Energia Solar - início"><img class="hr-logo" src="logo-powervel.png" alt="PowerVel Energia Solar"></a><div class="hr-brand-copy"><span class="region-intro">Atendimento em</span><strong class="region-name">Cascavel e região</strong></div></div></header>
 
 <!-- ==========================
 PÁGINA 1 — HERO + FORM
@@ -342,22 +373,14 @@ PÁGINA 1 — HERO + FORM
 
   <!-- ESQUERDA -->
   <div>
-    <div class="location">📍 CASCAVEL E REGIÃO</div>
-    <h1>Receba seu orçamento de energia solar <span>em poucos minutos.</span></h1>
-    <p class="hero-sub">Atendemos em Cascavel e região. Preencha abaixo — é rápido, leva menos de 1 minuto.</p>
-    <div class="badges">
-      <div class="badge">✓ 100% gratuito</div>
-      <div class="badge">✓ Sem compromisso</div>
-      <div class="badge">✓ Resposta rápida</div>
-      <div class="badge">✓ Atendimento em Cascavel e região</div>
-    </div>
+    <h1>Aproveite nossas <span>grandes ofertas</span> para instalar seu sistema de energia solar.</h1>
+    <p class="hero-sub hero-highlight">Preencha os dados abaixo e receba seu orçamento imediatamente.</p>
   </div>
 
   <!-- FORMULÁRIO INLINE -->
   <div class="form-card">
     <div class="form-card-title">Solicite seu orçamento</div>
-    <div class="form-card-sub">Preencha os dados abaixo para continuar</div>
-
+    
     <!-- Nome -->
     <div class="field">
       <label>Seu nome</label>
@@ -431,7 +454,11 @@ PÁGINA 1 — HERO + FORM
     <div class="error-msg" id="form1_error"></div>
 
     <button class="submit-btn" id="btn_step1">RECEBER MINHA PROPOSTA →</button>
-    <div class="micro">Gratuito • Sem compromisso • Menos de 1 minuto</div>
+    <div class="micro">Gratuito • Menos de 1 minuto</div>
+    <div class="below-form-badges">
+      <div class="badge">✓ 100% gratuito</div>
+      <div class="badge">✓ Resposta rápida</div>
+      </div>
   </div>
 
 </div>
